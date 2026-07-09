@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishan Srivastav | Portfolio | Data Science & AI</title>
+    <meta name="description" content="Portfolio of Ishan Srivastav - B.Tech student in Data Science & AI. Explorer of programming, LLMs, and emerging web technologies.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Interactive 3D Canvas Background -->
+    <div id="canvas-container">
+        <canvas id="webgl"></canvas>
+    </div>
+
+    <!-- Glowing Cyber Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="logo">
+            <a href="#hero">
+                <span class="logo-text-glow">ISHAN</span><span class="logo-accent">.TECH</span>
+            </a>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link-btn">Connect</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="badge-container scroll-reveal">
+                <span class="cyber-badge"><i class="fa-solid fa-microchip"></i> Future AI & Data Science Engineer</span>
+            </div>
+            <h1 class="hero-title scroll-reveal">
+                Hi, I'm <span class="text-gradient">Ishan Srivastav</span>
+            </h1>
+            <h2 class="hero-subtitle scroll-reveal">
+                I specialize in <span class="typing-text"></span>
+            </h2>
+            <p class="hero-desc scroll-reveal">
+                B.Tech student in Data Science & Artificial Intelligence. Dedicated to developing next-generation applications, processing complex data, and engineering solutions using Python, JavaScript, and Large Language Models.
+            </p>
+            <div class="hero-actions scroll-reveal">
+                <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+            </div>
+            <div class="hero-socials scroll-reveal">
+                <a href="https://www.linkedin.com/in/ishan-srivastav-5290982a7" target="_blank" class="social-icon-wrapper" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/srivastavishan82-creator" target="_blank" class="social-icon-wrapper" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="mailto:srivastavishan82@gmail.com" class="social-icon-wrapper" aria-label="Email">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Interactive Tech Card in Hero -->
+        <div class="hero-visual scroll-reveal">
+            <div class="glass-card tech-card">
+                <div class="card-glow"></div>
+                <div class="tech-card-header">
+                    <div class="dot-group">
+                        <span class="window-dot red"></span>
+                        <span class="window-dot yellow"></span>
+                        <span class="window-dot green"></span>
+                    </div>
+                    <span class="terminal-title">neuron_initialize.py</span>
+                </div>
+                <div class="tech-card-body">
+                    <pre><code><span class="code-keyword">import</span> tensorflow <span class="code-keyword">as</span> tf
+<span class="code-keyword">import</span> ishan
+
+<span class="code-comment"># Initializing B.Tech Data Science & AI</span>
+student = ishan.Profile(
+    education=<span class="code-string">"B.Tech (DS & AI)"</span>,
+    cgpa=<span class="code-number">8.8</span>,
+    focus=[<span class="code-string">"LLMs"</span>, <span class="code-string">"Python"</span>, <span class="code-string">"Analytics"</span>]
+)
+
+<span class="code-keyword">print</span>(student.get_status())
+<span class="code-output">>> "Always learning, building, & innovating..."</span></code></pre>
+                </div>
+                <div class="tech-card-footer">
+                    <div class="meta-stat">
+                        <i class="fa-solid fa-code-fork"></i>
+                        <span>Active Projects: 1</span>
+                    </div>
+                    <div class="meta-stat">
+                        <i class="fa-regular fa-clock"></i>
+                        <span>2025 - 2029 Cohort</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to Explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-circle-info"></i> OVERVIEW</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="about-content">
+                <!-- Cybernetic Dossier Avatar Card -->
+                <div class="glass-card dossier-card scroll-reveal">
+                    <div class="dossier-image-wrapper">
+                        <img src="avatar.jpg" alt="Ishan Srivastav Agentic Profile Avatar" class="dossier-img">
+                        <div class="dossier-overlay-scanline"></div>
+                        <div class="dossier-overlay-frame"></div>
+                    </div>
+                    <div class="dossier-metadata">
+                        <div class="dossier-meta-item">
+                            <span class="meta-label">SYSTEM_ID:</span>
+                            <span class="meta-value text-cyan">ISHAN_DS_AI_098</span>
+                        </div>
+                        <div class="dossier-meta-item">
+                            <span class="meta-label">ROLE:</span>
+                            <span class="meta-value text-purple">AGENTIC_DEV</span>
+                        </div>
+                        <div class="dossier-meta-item">
+                            <span class="meta-label">STATUS:</span>
+                            <span class="meta-value text-green"><i class="fa-solid fa-circle-notch fa-spin"></i> ACTIVE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Details Column: Text & Stats Grid -->
+                <div class="about-details-column">
+                    <div class="about-text-column">
+                        <p class="about-lead">
+                            I am an engineering student with a strong interest in technology, problem-solving, and continuous learning.
+                        </p>
+                        <p class="about-paragraph">
+                            I am passionate about developing my technical and professional skills through academic projects, certifications, and hands-on learning experiences. I enjoy exploring new technologies and expanding my knowledge in areas such as programming, software development, and emerging technologies.
+                        </p>
+                        <p class="about-paragraph">
+                            My goal is to apply my learning to real-world challenges while continuously improving myself both personally and professionally. I believe in lifelong learning, collaboration, and growth, and I am always eager to connect with like-minded professionals, learn from industry experts, and explore opportunities to contribute and grow.
+                        </p>
+                    </div>
+                    <div class="about-grid-column">
+                        <div class="glass-card stat-card scroll-reveal">
+                            <i class="fa-solid fa-graduation-cap stat-icon text-cyan"></i>
+                            <h3 class="stat-title">Education Focus</h3>
+                            <p class="stat-desc">B.Tech in Data Science & Artificial Intelligence</p>
+                        </div>
+                        <div class="glass-card stat-card scroll-reveal">
+                            <i class="fa-solid fa-brain stat-icon text-purple"></i>
+                            <h3 class="stat-title">Specialization</h3>
+                            <p class="stat-desc">Large Language Models & Web Development</p>
+                        </div>
+                        <div class="glass-card stat-card scroll-reveal">
+                            <i class="fa-solid fa-chart-line stat-icon text-pink"></i>
+                            <h3 class="stat-title">Academics</h3>
+                            <p class="stat-desc">Strong Academic Foundation with 8.8 CGPA</p>
+                        </div>
+                        <div class="glass-card stat-card scroll-reveal">
+                            <i class="fa-solid fa-seedling stat-icon text-green"></i>
+                            <h3 class="stat-title">Philosophy</h3>
+                            <p class="stat-desc">Lifelong learning, collaboration, and growth</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-user-graduate"></i> JOURNEY</span>
+                <h2 class="section-title">Education</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item left scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">Aug 2025 – Aug 2029</span>
+                        <h3 class="timeline-title">Bachelor of Technology (B.Tech)</h3>
+                        <h4 class="timeline-subtitle text-gradient">Data Science & Artificial Intelligence</h4>
+                        <p class="timeline-school">Shri Ramswaroop Memorial University</p>
+                        <div class="timeline-footer">
+                            <span class="badge"><i class="fa-solid fa-star"></i> CGPA: 8.8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item right scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">Apr 2024 – Apr 2025</span>
+                        <h3 class="timeline-title">XIIth (Senior Secondary)</h3>
+                        <h4 class="timeline-subtitle">Science Stream</h4>
+                        <p class="timeline-school">Vishwanath Academy</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item left scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">Apr 2022 – Apr 2023</span>
+                        <h3 class="timeline-title">Xth (Secondary)</h3>
+                        <h4 class="timeline-subtitle">Mathematics & Science</h4>
+                        <p class="timeline-school">Vishwanath Academy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-bolt"></i> CAPABILITIES</span>
+                <h2 class="section-title">Skills & Tech Stack</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="skills-layout">
+                <!-- Left: Tech Categories & Interactive Chips -->
+                <div class="tech-grid-column">
+                    
+                    <!-- Programming -->
+                    <div class="tech-category-block scroll-reveal">
+                        <h3 class="tech-category-title"><i class="fa-solid fa-code text-cyan"></i> Programming</h3>
+                        <div class="chips-container">
+                            <div class="skill-chip" data-skill="python">
+                                <i class="fa-brands fa-python text-cyan"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-chip" data-skill="clanguage">
+                                <i class="fa-solid fa-terminal text-cyan"></i>
+                                <span>C Language</span>
+                            </div>
+                            <div class="skill-chip" data-skill="javascript">
+                                <i class="fa-brands fa-js text-cyan"></i>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="tech-category-block scroll-reveal">
+                        <h3 class="tech-category-title"><i class="fa-solid fa-desktop text-purple"></i> Web Development</h3>
+                        <div class="chips-container">
+                            <div class="skill-chip" data-skill="htmlcss">
+                                <i class="fa-brands fa-html5 text-purple"></i>
+                                <span>HTML5 & CSS3</span>
+                            </div>
+                            <div class="skill-chip" data-skill="uiux">
+                                <i class="fa-solid fa-compass-drafting text-purple"></i>
+                                <span>UI/UX Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data & AI Tech -->
+                    <div class="tech-category-block scroll-reveal">
+                        <h3 class="tech-category-title"><i class="fa-solid fa-network-wired text-pink"></i> Data & AI Tech</h3>
+                        <div class="chips-container">
+                            <div class="skill-chip" data-skill="mysql">
+                                <i class="fa-solid fa-database text-pink"></i>
+                                <span>MySQL Database</span>
+                            </div>
+                            <div class="skill-chip" data-skill="llm">
+                                <i class="fa-solid fa-brain text-pink"></i>
+                                <span>Large Language Models</span>
+                            </div>
+                            <div class="skill-chip" data-skill="datascience">
+                                <i class="fa-solid fa-chart-pie text-pink"></i>
+                                <span>Data Science</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right: Cyber Console Inspector -->
+                <div class="tech-console-column scroll-reveal">
+                    <div class="glass-card console-card">
+                        <div class="console-header">
+                            <div class="dot-group">
+                                <span class="window-dot red"></span>
+                                <span class="window-dot yellow"></span>
+                                <span class="window-dot green"></span>
+                            </div>
+                            <span class="console-title"><i class="fa-solid fa-microchip"></i> tech_dossier.sh</span>
+                        </div>
+                        <div class="console-body" id="consoleBody">
+                            <div class="console-placeholder">
+                                <p class="console-line text-cyan">&gt;&gt; SYSTEM READY. INTERFACE LINKED.</p>
+                                <p class="console-line text-muted">// Hover over any skill node on the left to inspect ecosystem diagnostics...</p>
+                                <div class="console-ascii">
+   _     _              
+  | |   | |             
+  | |___| | __ _ ___ ___ 
+  |  ___  |/ _` / __/ __|
+  | |   | | (_| \__ \__ \
+  |_|   |_|\__,_|___/___/
+                                </div>
+                                <p class="console-line text-purple" style="margin-top: 15px;">&gt;&gt; 8 capability nodes identified. Status: STABLE.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-folder-open"></i> CREATIONS</span>
+                <h2 class="section-title">Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="projects-container">
+                <!-- Project 1: Neuro-Samurai -->
+                <div class="glass-card project-card scroll-reveal">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=80" alt="Neuro-Samurai CV Agent" class="project-img">
+                        <div class="project-img-overlay"></div>
+                        <div class="project-overlay-content">
+                            <i class="fa-solid fa-shield-halved project-icon"></i>
+                            <span class="project-tag-status">Active Research</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>#ComputerVision</span>
+                            <span>#YOLOv8</span>
+                            <span>#DeepLearning</span>
+                        </div>
+                        <h3 class="project-title">Neuro-Samurai Threat Detection</h3>
+                        <p class="project-desc">
+                            A real-time object detection and segmentation network utilizing YOLOv8 architectures. Fine-tuned on custom high-risk tactical layouts to enable threat assessment inside simulated cybernetic environments.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge"><i class="fa-brands fa-python text-blue"></i> Python</span>
+                            <span class="tech-badge"><i class="fa-solid fa-fire text-orange"></i> PyTorch</span>
+                            <span class="tech-badge"><i class="fa-solid fa-camera text-cyan"></i> OpenCV</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavishan82-creator" target="_blank" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Explore Dev
+                            </a>
+                            <a href="https://github.com/srivastavishan82-creator" target="_blank" class="btn btn-secondary btn-sm">
+                                <i class="fa-brands fa-github"></i> Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: SynthGen AI -->
+                <div class="glass-card project-card scroll-reveal">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1624969862644-791f3dc98927?auto=format&fit=crop&w=800&q=80" alt="SynthGen AI Model" class="project-img">
+                        <div class="project-img-overlay"></div>
+                        <div class="project-overlay-content">
+                            <i class="fa-solid fa-brain project-icon"></i>
+                            <span class="project-tag-status">Model Live</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>#GenerativeAI</span>
+                            <span>#DiffusionModels</span>
+                            <span>#AICharacters</span>
+                        </div>
+                        <h3 class="project-title">SynthGen Humanoid Generator</h3>
+                        <p class="project-desc">
+                            A deep generative suite using custom Latent Diffusion configurations to synthesize stylized cyberpunk characters. Integrates stable diffusion APIs, textual inversion embeddings, and prompt-guided conditioning.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge"><i class="fa-solid fa-fire text-orange"></i> PyTorch</span>
+                            <span class="tech-badge"><i class="fa-solid fa-face-smile text-yellow"></i> Hugging Face</span>
+                            <span class="tech-badge"><i class="fa-brands fa-python text-blue"></i> Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavishan82-creator" target="_blank" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-bolt"></i> Run Model
+                            </a>
+                            <a href="https://github.com/srivastavishan82-creator" target="_blank" class="btn btn-secondary btn-sm">
+                                <i class="fa-brands fa-github"></i> Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Tours and Travels -->
+                <div class="glass-card project-card scroll-reveal">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="Travel-X Site Banner" class="project-img">
+                        <div class="project-img-overlay"></div>
+                        <div class="project-overlay-content">
+                            <i class="fa-solid fa-earth-americas project-icon"></i>
+                            <span class="project-tag-status">Live Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>#WebDevelopment</span>
+                            <span>#TravelNavigation</span>
+                            <span>#ResponsiveUI</span>
+                        </div>
+                        <h3 class="project-title">Travel-X Tour Platform</h3>
+                        <p class="project-desc">
+                            A highly interactive, visually striking travel and tourism website. Serves as a solid showcase of layout principles, advanced CSS animations, and complex user navigation dynamics.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge"><i class="fa-brands fa-html5 text-orange"></i> HTML5</span>
+                            <span class="tech-badge"><i class="fa-brands fa-css3-alt text-blue"></i> CSS3</span>
+                            <span class="tech-badge"><i class="fa-brands fa-js text-yellow"></i> JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://srivastavishan82-creator.github.io/Travell-and-Tours-Website/" target="_blank" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit Site
+                            </a>
+                            <a href="https://github.com/srivastavishan82-creator/Travell-and-Tours-Website" target="_blank" class="btn btn-secondary btn-sm">
+                                <i class="fa-brands fa-github"></i> Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-award"></i> CREDENTIALS</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="certifications-grid">
+                <!-- Certification Card 1 -->
+                <div class="glass-card cert-card scroll-reveal">
+                    <div class="cert-glow"></div>
+                    <div class="cert-icon-container">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-issuer">TCS-iON Certification</span>
+                        <h3 class="cert-title">Large Language Models (LLM)</h3>
+                        <p class="cert-desc">
+                            Comprehensive certification in Large Language Models (LLM) architecture, tokenization, fine-tuning, prompt engineering, and operationalization of generative AI systems.
+                        </p>
+                        <div class="cert-footer">
+                            <span class="cert-status"><i class="fa-solid fa-circle-check text-green"></i> Verified Credential</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> CONTACT</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info Column -->
+                <div class="contact-info-column">
+                    <h3 class="contact-subtitle scroll-reveal">Start a Conversation</h3>
+                    <p class="contact-lead-text scroll-reveal">
+                        Feel free to reach out to me for project collaborations, internships, queries, or just to talk about AI, data science, and web development.
+                    </p>
+
+                    <div class="contact-cards-container">
+                        <!-- Card 1: Email -->
+                        <div class="glass-card contact-detail-card scroll-reveal" onclick="copyText('srivastavishan82@gmail.com', this)">
+                            <div class="contact-card-icon bg-cyan-glow">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <div class="contact-card-text">
+                                <span>Email Me</span>
+                                <strong>srivastavishan82@gmail.com</strong>
+                            </div>
+                            <div class="contact-copy-tip">Click to Copy</div>
+                        </div>
+
+                        <!-- Card 2: Phone -->
+                        <div class="glass-card contact-detail-card scroll-reveal" onclick="copyText('8303546481', this)">
+                            <div class="contact-card-icon bg-purple-glow">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-card-text">
+                                <span>Call Me</span>
+                                <strong>+91 8303546481</strong>
+                            </div>
+                            <div class="contact-copy-tip">Click to Copy</div>
+                        </div>
+
+                        <!-- Card 3: LinkedIn -->
+                        <a href="https://www.linkedin.com/in/ishan-srivastav-5290982a7" target="_blank" class="glass-card contact-detail-card scroll-reveal">
+                            <div class="contact-card-icon bg-blue-glow">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-card-text">
+                                <span>LinkedIn Connection</span>
+                                <strong>ishan-srivastav-5290982a7</strong>
+                            </div>
+                            <div class="contact-copy-tip"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form Column -->
+                <div class="contact-form-column scroll-reveal">
+                    <div class="glass-card contact-form-card">
+                        <form id="contactForm" action="https://formsubmit.co/srivastavishan82@gmail.com" method="POST">
+                            <!-- FormSubmit Configurations -->
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_next" value="https://srivastavishan82-creator.github.io/Travell-and-Tours-Website/">
+                            
+                            <h3 class="form-title">Send Terminal Message</h3>
+                            
+                            <div class="input-group">
+                                <input type="text" name="name" required placeholder=" ">
+                                <label><i class="fa-regular fa-user"></i> Name</label>
+                            </div>
+
+                            <div class="input-group">
+                                <input type="email" name="email" required placeholder=" ">
+                                <label><i class="fa-regular fa-envelope"></i> Email Address</label>
+                            </div>
+
+                            <div class="input-group">
+                                <input type="text" name="subject" required placeholder=" ">
+                                <label><i class="fa-solid fa-bars"></i> Subject</label>
+                            </div>
+
+                            <div class="input-group">
+                                <textarea name="message" required rows="4" placeholder=" "></textarea>
+                                <label><i class="fa-regular fa-message"></i> Message Details</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-text-glow">ISHAN</span><span class="logo-accent">.TECH</span>
+            </div>
+            <p class="footer-copyright">
+                &copy; 2026 Ishan Srivastav. All rights reserved
+            </p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Connect</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Cyber HUD Dashboard -->
+    <div class="cyber-hud-dashboard">
+        <button id="hudSoundBtn" class="hud-btn" onclick="toggleSoundSystem()" title="Toggle Access Sound Node">
+            <i class="fa-solid fa-volume-xmark"></i>
+        </button>
+        <button id="hudMatrixBtn" class="hud-btn" onclick="toggleMatrixEffect()" title="Toggle Matrix Code Overlay">
+            <i class="fa-solid fa-code"></i>
+        </button>
+        <button id="hudThemeBtn" class="hud-btn" onclick="cycleHUDTheme()" title="Cycle Cyber HUD Accent Color">
+            <i class="fa-solid fa-palette"></i>
+        </button>
+        <button id="hudTerminalBtn" class="hud-btn" onclick="toggleConsoleDrawer()" title="Open System Command Terminal">
+            <i class="fa-solid fa-terminal"></i>
+        </button>
+    </div>
+
+    <!-- Slide-Out System Command Terminal Drawer -->
+    <div class="console-drawer" id="consoleDrawer">
+        <div class="console-drawer-header">
+            <span><i class="fa-solid fa-terminal text-cyan"></i> SYSTEM_COMMAND_TERMINAL</span>
+            <button class="console-drawer-close" onclick="toggleConsoleDrawer()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="console-drawer-output" id="drawerOutput">
+            <p class="console-line text-cyan">&gt;&gt; ISHAN_PORTFOLIO COMMAND OS v1.0.0</p>
+            <p class="console-line text-muted">// Welcome Agent. Type /help to see all available commands.</p>
+        </div>
+        <div class="console-drawer-input-line">
+            <span class="prompt-symbol">&gt;</span>
+            <input type="text" id="drawerInput" placeholder="Enter cyber command..." autocomplete="off">
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">Text copied to clipboard!</div>
+
+    <!-- Include Three.js for 3D Neural Web -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
